@@ -7,6 +7,7 @@
 #include "luces.h"
 #include "odometro.h"
 #include "lcd_16x2.h"
+#include "direccionales.h"
 
 static const char *TAG = "ECU_MOTO";
 
@@ -18,6 +19,7 @@ void app_main(void) {
     luces_init();
     odometro_init(&ecu);
     lcd_init();
+    direccionales_init();
 
    int pct_acel = ((int)ecu.acelerador_raw * 100) / 4095;
     ESP_LOGI(TAG, "BAT: %.2fV (Nv %d) | IGN: %d | ACEL: %d%% | VEL: %.1f km/h | KM: %.2f",

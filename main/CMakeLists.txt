@@ -6,6 +6,7 @@ idf_component_register(
         "src/luces.c"
         "src/odometro.c"
         "src/lcd_16x2.c"
+        "src/direccionales.c"
     INCLUDE_DIRS
         "include"
     REQUIRES
